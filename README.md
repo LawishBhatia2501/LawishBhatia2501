@@ -2,7 +2,9 @@
 
 ### Full-stack developer · React, TypeScript and Node.js
 
-I build web apps, from a ball-by-ball cricket scorer to a posture monitor that runs in the browser. I like working on the details behind the numbers people see on screen.
+I’m pursuing a **B.Tech in Electronics and Communication Engineering** at the **Indian Institute of Information Technology Una (IIIT Una)**. I expect to graduate in **2028**.
+
+I build full-stack web apps for tracking links, managing team projects and scoring cricket matches. With AlignMe, I’m exploring how computer vision can give people real-time posture feedback in the browser.
 
 ## Project spotlight
 
@@ -61,3 +63,9 @@ CricTrack [checks the scorecard version](https://github.com/LawishBhatia2501/cri
 
 - **Backend reliability** · How does [LinkPulse](https://github.com/LawishBhatia2501/LinkPulse/blob/main/backend/src/links.ts#L209-L242) handle two visitors trying to use the last click on a limited link?
 - **Computer vision** · How can [AlignMe](https://github.com/LawishBhatia2501/AlignMe-ai/blob/main/src/utils/postureClassifier.ts) give useful posture feedback when the camera angle changes?
+
+## Connect with me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lawish-bhatia-867608320/) [![LeetCode](https://img.shields.io/badge/LeetCode-20232A?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Lawish_Bhatia/)
+
+**Email** · [lawishbhatia5@gmail.com](mailto:lawishbhatia5@gmail.com)

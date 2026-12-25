@@ -4,13 +4,7 @@
 
 I’m pursuing a **B.Tech in Electronics and Communication Engineering** at the **Indian Institute of Information Technology Una (IIIT Una)**. I expect to graduate in **2028**.
 
-I build full-stack web apps for tracking links, managing team projects and scoring cricket matches. With AlignMe, I’m exploring how computer vision can give people real-time posture feedback in the browser.
-
-## Project spotlight
-
-**[CricTrack](https://cricket-tracker-alpha.vercel.app/) · What happens when two people score the same ball?**
-
-CricTrack [checks the scorecard version](https://github.com/LawishBhatia2501/cricket-tracker/blob/main/backend/src/routes/events.js#L50-L59) before accepting an update. If one scorer has already recorded the delivery, the other sees a prompt to check the last ball.
+I build full-stack web applications with a focus on intuitive interfaces and reliable backend systems.
 
 ## Tech stack
 

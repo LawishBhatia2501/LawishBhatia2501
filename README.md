@@ -1,9 +1,24 @@
 # Lawish Bhatia
 
-I build full-stack web apps with React and Node.js. My projects range from team workspaces and live cricket scoring to browser-based computer vision.
+### Full-stack developer · React, TypeScript and Node.js
 
-**Languages** · TypeScript, JavaScript, HTML and CSS<br>
-**Data and testing** · PostgreSQL, MongoDB, Redis, Playwright and GitHub Actions
+I build web apps, from a ball-by-ball cricket scorer to a posture monitor that runs in the browser. I like working on the details behind the numbers people see on screen.
+
+## Project spotlight
+
+**[CricTrack](https://cricket-tracker-alpha.vercel.app/) · What happens when two people score the same ball?**
+
+CricTrack [checks the scorecard version](https://github.com/LawishBhatia2501/cricket-tracker/blob/main/backend/src/routes/events.js#L50-L59) before accepting an update. If one scorer has already recorded the delivery, the other sees a prompt to check the last ball.
+
+## Tech stack
+
+**Languages**<br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
+**Frontend and computer vision**<br>![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F3142?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-654FF0?style=flat-square&logo=vite&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-006766?style=flat-square&logo=mediapipe&logoColor=white)
+
+**Backend and databases**<br>![Node.js](https://img.shields.io/badge/Node.js-31743C?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-24292F?style=flat-square&logo=express&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-00684A?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-B72923?style=flat-square&logo=redis&logoColor=white)
+
+**Testing and deployment**<br>![Playwright](https://img.shields.io/badge/Playwright-237546?style=flat-square&logo=playwright&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-1263B0?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-1763C2?style=flat-square&logo=githubactions&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-18181B?style=flat-square&logo=vercel&logoColor=white)
 
 ## Featured projects
 
@@ -41,3 +56,8 @@ I build full-stack web apps with React and Node.js. My projects range from team 
 </td>
 </tr>
 </table>
+
+## What I’m exploring
+
+- **Backend reliability** · How does [LinkPulse](https://github.com/LawishBhatia2501/LinkPulse/blob/main/backend/src/links.ts#L209-L242) handle two visitors trying to use the last click on a limited link?
+- **Computer vision** · How can [AlignMe](https://github.com/LawishBhatia2501/AlignMe-ai/blob/main/src/utils/postureClassifier.ts) give useful posture feedback when the camera angle changes?

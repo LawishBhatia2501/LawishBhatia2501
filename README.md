@@ -80,6 +80,13 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 - **Retrieval-augmented generation (RAG)** · How could a study assistant explain a wrong answer and point to the exact passage in a student’s notes?
 - **Computer vision** · How can I tell when someone changes posture and when they’ve simply tilted their laptop screen?
 
+## 📊 GitHub Stats
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
+  <img src="./assets/languages-light.svg" width="486" alt="Most used languages across my five featured projects by code size. JavaScript 55.448%, TypeScript 31.160%, CSS 6.809%, Python 6.356%, HTML 0.155%, Dockerfile 0.040%, Shell 0.026%, Batchfile 0.006%.">
+</picture>
+
 ## Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lawish-bhatia-867608320/) [![LeetCode](https://img.shields.io/badge/LeetCode-20232A?style=flat-square&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Lawish_Bhatia/)

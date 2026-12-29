@@ -1,47 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="486" height="232" viewBox="0 0 486 232" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="486" height="198" viewBox="0 0 486 198" role="img" aria-labelledby="title desc">
   <title id="title">Most Used Languages</title>
-  <desc id="desc">Share of code across five featured projects by byte count. JavaScript 55.448%, TypeScript 31.160%, CSS 6.809%, Python 6.356%, HTML 0.155%, Dockerfile 0.040%, Shell 0.026%, Batchfile 0.006%.</desc>
+  <desc id="desc">Share of code across five featured projects by byte count. JavaScript 55.4%, TypeScript 31.2%, CSS 6.8%, Python 6.4%, HTML 0.2%.</desc>
   <defs>
     <clipPath id="bar"><rect x="24" y="60" width="438" height="11" rx="5.5"/></clipPath>
   </defs>
-  <rect x=".5" y=".5" width="485" height="231" rx="9" fill="#ffffff" stroke="#d1d9e0"/>
+  <rect x=".5" y=".5" width="485" height="197" rx="9" fill="#ffffff" stroke="#d1d9e0"/>
   <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', sans-serif">
     <text x="24" y="39" fill="#0969da" font-size="21" font-weight="600">Most Used Languages</text>
     <g clip-path="url(#bar)">
-      <rect x="24.00000" y="60" width="242.86019" height="11" fill="#f1e05a"/>
-      <rect x="266.86019" y="60" width="136.48269" height="11" fill="#3178c6"/>
-      <rect x="403.34288" y="60" width="29.82178" height="11" fill="#663399"/>
-      <rect x="433.16466" y="60" width="27.83983" height="11" fill="#3572A5"/>
-      <rect x="461.00449" y="60" width="0.67918" height="11" fill="#e34c26"/>
-      <rect x="461.68367" y="60" width="0.17439" height="11" fill="#384d54"/>
-      <rect x="461.85806" y="60" width="0.11379" height="11" fill="#89e051"/>
-      <rect x="461.97185" y="60" width="0.02815" height="11" fill="#C1F12E"/>
+      <rect x="24.00000" y="60" width="243.03571" height="11" fill="#f1e05a"/>
+      <rect x="267.03571" y="60" width="136.58133" height="11" fill="#3178c6"/>
+      <rect x="403.61705" y="60" width="29.84333" height="11" fill="#663399"/>
+      <rect x="433.46038" y="60" width="27.85995" height="11" fill="#3572A5"/>
+      <rect x="461.32033" y="60" width="0.67967" height="11" fill="#e34c26"/>
     </g>
     <g font-size="15" fill="#1f2328">
       <circle cx="30" cy="98" r="6" fill="#f1e05a" stroke="#1f2328" stroke-opacity=".18"/>
       <text x="45" y="103">JavaScript</text>
-      <text x="227" y="103" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">55.448%</text>
+      <text x="227" y="103" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">55.4%</text>
       <circle cx="30" cy="132" r="6" fill="#3178c6" stroke="#1f2328" stroke-opacity=".18"/>
       <text x="45" y="137">TypeScript</text>
-      <text x="227" y="137" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">31.160%</text>
+      <text x="227" y="137" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">31.2%</text>
       <circle cx="30" cy="166" r="6" fill="#663399" stroke="#1f2328" stroke-opacity=".18"/>
       <text x="45" y="171">CSS</text>
-      <text x="227" y="171" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">6.809%</text>
-      <circle cx="30" cy="200" r="6" fill="#3572A5" stroke="#1f2328" stroke-opacity=".18"/>
-      <text x="45" y="205">Python</text>
-      <text x="227" y="205" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">6.356%</text>
-      <circle cx="265" cy="98" r="6" fill="#e34c26" stroke="#1f2328" stroke-opacity=".18"/>
-      <text x="280" y="103">HTML</text>
-      <text x="462" y="103" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">0.155%</text>
-      <circle cx="265" cy="132" r="6" fill="#384d54" stroke="#1f2328" stroke-opacity=".18"/>
-      <text x="280" y="137">Dockerfile</text>
-      <text x="462" y="137" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">0.040%</text>
-      <circle cx="265" cy="166" r="6" fill="#89e051" stroke="#1f2328" stroke-opacity=".18"/>
-      <text x="280" y="171">Shell</text>
-      <text x="462" y="171" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">0.026%</text>
-      <circle cx="265" cy="200" r="6" fill="#C1F12E" stroke="#1f2328" stroke-opacity=".18"/>
-      <text x="280" y="205">Batchfile</text>
-      <text x="462" y="205" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">0.006%</text>
+      <text x="227" y="171" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">6.8%</text>
+      <circle cx="265" cy="98" r="6" fill="#3572A5" stroke="#1f2328" stroke-opacity=".18"/>
+      <text x="280" y="103">Python</text>
+      <text x="462" y="103" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">6.4%</text>
+      <circle cx="265" cy="132" r="6" fill="#e34c26" stroke="#1f2328" stroke-opacity=".18"/>
+      <text x="280" y="137">HTML</text>
+      <text x="462" y="137" text-anchor="end" fill="#424a53" style="font-variant-numeric:tabular-nums">0.2%</text>
     </g>
   </g>
 </svg>

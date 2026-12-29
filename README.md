@@ -65,24 +65,17 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 </tr>
 </table>
 
-## What I’ve done
+## Current Focus
 
-- **[GateScope ECE](https://github.com/LawishBhatia2501/GateScope-ECE/blob/main/src/useExamSync.ts)** · Built an autosave queue so students can move to the next question while an answer saves.
-- **[LinkPulse](https://github.com/LawishBhatia2501/LinkPulse/blob/main/backend/src/links.ts#L209-L242)** · Added a database check so two visitors can’t both use the last click on a limited link.
-- **[TaskFlow](https://github.com/LawishBhatia2501/task-manager/blob/main/backend/src/services/TaskService.js#L99-L107)** · Made status updates recheck who owns the task if it changes hands while someone is editing it.
-- **[CricTrack](https://github.com/LawishBhatia2501/cricket-tracker/blob/main/backend/src/routes/events.js#L49-L59)** · Added scorecard version checks so scorers can catch conflicting updates to the same ball.
-- **[AlignMe AI](https://github.com/LawishBhatia2501/AlignMe-ai/blob/main/src/utils/postureClassifier.ts)** · Adapted posture checks to the webcam view. A face-only view can measure head tilt without guessing back position.
-
-## What I’m exploring
-
-- **Retrieval-augmented generation (RAG)** · How could a study assistant explain a wrong answer and point to the exact passage in a student’s notes?
-- **Computer vision** · How can I tell when someone changes posture and when they’ve simply tilted their laptop screen?
+- **LLMs and retrieval-augmented generation (RAG)** · Exploring how a study assistant can explain mistakes and cite the relevant passages in a student’s notes.
+- **Agentic AI** · Learning how agents can use tools to plan a study session, generate practice questions and check the answers.
+- **Computer vision** · Exploring how to distinguish a change in posture from a change in camera angle.
 
 ## 📊 GitHub Stats
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
-  <img src="./assets/languages-light.svg" width="486" alt="Most used languages across my five featured projects by code size. JavaScript 55.448%, TypeScript 31.160%, CSS 6.809%, Python 6.356%, HTML 0.155%, Dockerfile 0.040%, Shell 0.026%, Batchfile 0.006%.">
+  <img src="./assets/languages-light.svg" width="486" alt="Most Used Languages by code size. JavaScript 55.4%, TypeScript 31.2%, CSS 6.8%, Python 6.4%, HTML 0.2%.">
 </picture>
 
 ## Connect with me

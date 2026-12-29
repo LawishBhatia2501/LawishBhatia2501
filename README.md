@@ -22,18 +22,6 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 
 <table>
 <tr>
-<td width="50%" valign="middle">
-<a href="https://gatescope-ece.vercel.app/"><img src="https://raw.githubusercontent.com/LawishBhatia2501/GateScope-ECE/main/docs/desk.png" alt="GateScope study desk with an interactive sampling theorem lesson and subject practice" width="100%"></a>
-</td>
-<td width="50%" valign="middle">
-<h3><a href="https://github.com/LawishBhatia2501/GateScope-ECE">GateScope ECE</a></h3>
-<p>Prepare for GATE Electronics and Communication Engineering with 15 years of past papers and 10 original mock tests.</p>
-<p>Practice by topic, take a timed exam and turn missed questions into a personal revision list.</p>
-<p><strong>Python</strong> · FastAPI · PostgreSQL<br><strong>TypeScript</strong> · React · Vite</p>
-<p><strong><a href="https://gatescope-ece.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/GateScope-ECE">Repository</a> · <a href="https://github.com/LawishBhatia2501/GateScope-ECE/blob/main/backend/engine.py#L38-L82">Grading logic</a></p>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/LawishBhatia2501/LinkPulse">LinkPulse</a></h3>
 <a href="https://linkpulse-nine-omega.vercel.app/"><img src="https://raw.githubusercontent.com/LawishBhatia2501/LinkPulse/main/docs/screenshots/dashboard.png" alt="LinkPulse dashboard showing clicks, devices and traffic sources" width="100%"></a>
@@ -64,6 +52,16 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 <p><strong>TypeScript</strong> · React · MediaPipe · Recharts</p>
 <p><strong><a href="https://alignme-ai.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/AlignMe-ai">Repository</a> · <a href="https://github.com/LawishBhatia2501/AlignMe-ai/blob/main/src/utils/postureClassifier.ts">Posture rules</a></p>
 </td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LawishBhatia2501/GateScope-ECE">GateScope ECE</a></h3>
+<a href="https://gatescope-ece.vercel.app/"><img src="https://raw.githubusercontent.com/LawishBhatia2501/GateScope-ECE/main/docs/desk.png" alt="GateScope study desk with an interactive sampling theorem lesson and subject practice" width="100%"></a>
+<p>Practice GATE ECE questions by topic, take timed tests from 15 years of past papers and try 10 original mocks.</p>
+<p><strong>Python</strong> · FastAPI · React · PostgreSQL</p>
+<p><strong><a href="https://gatescope-ece.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/GateScope-ECE">Repository</a> · <a href="https://github.com/LawishBhatia2501/GateScope-ECE/blob/main/backend/engine.py#L38-L82">Grading logic</a></p>
+</td>
+<td width="50%" valign="top"></td>
 </tr>
 </table>
 

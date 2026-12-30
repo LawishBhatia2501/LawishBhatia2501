@@ -10,7 +10,9 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 
 **Languages**<br>![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
 
-**Frontend and computer vision**<br>![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F3142?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-654FF0?style=flat-square&logo=vite&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-006766?style=flat-square&logo=mediapipe&logoColor=white)
+**Frontend**<br>![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-101010?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F3142?style=flat-square&logo=tailwindcss&logoColor=38BDF8) ![Vite](https://img.shields.io/badge/Vite-654FF0?style=flat-square&logo=vite&logoColor=white)
+
+**AI and computer vision**<br>![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white) ![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square&logo=qwen&logoColor=white) ![ONNX Runtime](https://img.shields.io/badge/ONNX_Runtime-34495E?style=flat-square&logo=onnx&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-006766?style=flat-square&logo=mediapipe&logoColor=white)
 
 **Backend**<br>![Node.js](https://img.shields.io/badge/Node.js-31743C?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-24292F?style=flat-square&logo=express&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-00796B?style=flat-square&logo=fastapi&logoColor=white)
 
@@ -61,7 +63,13 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 <p><strong>Python</strong> · FastAPI · React · PostgreSQL</p>
 <p><strong><a href="https://gatescope-ece.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/GateScope-ECE">Repository</a> · <a href="https://github.com/LawishBhatia2501/GateScope-ECE/blob/main/backend/engine.py#L38-L82">Grading logic</a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/LawishBhatia2501/ResearchOS">ResearchOS</a></h3>
+<a href="https://github.com/LawishBhatia2501/ResearchOS"><img src="https://raw.githubusercontent.com/LawishBhatia2501/ResearchOS/main/docs/workspace.png" alt="ResearchOS workspace with a research question, source selection and example reports" width="100%"></a>
+<p>Ask questions about your files or public sources. Review the agent’s search plan and open the passage behind each cited finding.</p>
+<p><strong>Python</strong> · Next.js · FastAPI · LangGraph · Qwen</p>
+<p><strong><a href="https://github.com/LawishBhatia2501/ResearchOS#get-started">Run locally</a></strong> · <a href="https://github.com/LawishBhatia2501/ResearchOS">Repository</a> · <a href="https://github.com/LawishBhatia2501/ResearchOS/blob/main/docs/verification.md">AI evaluation</a></p>
+</td>
 </tr>
 </table>
 
@@ -75,7 +83,7 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
-  <img src="./assets/languages-light.svg" width="486" alt="Most Used Languages by code size. JavaScript 55.4%, TypeScript 31.2%, CSS 6.8%, Python 6.4%, HTML 0.2%.">
+  <img src="./assets/languages-light.svg" width="486" alt="Most Used Languages by code size across six projects. JavaScript 50.1%, TypeScript 31.1%, Python 11.2%, CSS 7.4%, HTML 0.1%.">
 </picture>
 
 ## Connect with me

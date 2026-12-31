@@ -68,7 +68,7 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 <a href="https://github.com/LawishBhatia2501/ResearchOS"><img src="https://raw.githubusercontent.com/LawishBhatia2501/ResearchOS/main/docs/workspace.png" alt="ResearchOS workspace with a research question, source selection and example reports" width="100%"></a>
 <p>Ask questions about your files or public sources. Review the agent’s search plan and open the passage behind each cited finding.</p>
 <p><strong>Python</strong> · Next.js · FastAPI · LangGraph · Qwen</p>
-<p><strong><a href="https://github.com/LawishBhatia2501/ResearchOS#get-started">Run locally</a></strong> · <a href="https://github.com/LawishBhatia2501/ResearchOS">Repository</a> · <a href="https://github.com/LawishBhatia2501/ResearchOS/blob/main/docs/verification.md">AI evaluation</a></p>
+<p><strong><a href="https://researchos-lawish.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/ResearchOS">Repository</a> · <a href="https://github.com/LawishBhatia2501/ResearchOS/blob/main/docs/verification.md">AI evaluation</a></p>
 </td>
 </tr>
 </table>

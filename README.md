@@ -22,56 +22,17 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 
 ## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LawishBhatia2501/LinkPulse">LinkPulse</a></h3>
-<a href="https://linkpulse-nine-omega.vercel.app/"><img src="https://raw.githubusercontent.com/LawishBhatia2501/LinkPulse/main/docs/screenshots/dashboard.png" alt="LinkPulse dashboard showing clicks, devices and traffic sources" width="100%"></a>
-<p>Create short links and branded QR codes. Change the destination after printing and compare campaign traffic.</p>
-<p><strong>TypeScript</strong> · React · Express · PostgreSQL</p>
-<p><strong><a href="https://linkpulse-nine-omega.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/LinkPulse">Repository</a> · <a href="https://github.com/LawishBhatia2501/LinkPulse/blob/main/backend/src/links.ts">Redirect logic</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LawishBhatia2501/task-manager">TaskFlow</a></h3>
-<a href="https://taskflow-lawish.vercel.app/"><img src="https://raw.githubusercontent.com/LawishBhatia2501/task-manager/main/docs/dashboard.png" alt="TaskFlow dashboard showing deadlines and workload" width="100%"></a>
-<p>Assign tasks, check workloads and track deadlines across projects. See the same work in a list or on a board.</p>
-<p><strong>JavaScript</strong> · React · Express · PostgreSQL</p>
-<p><strong><a href="https://taskflow-lawish.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/task-manager">Repository</a> · <a href="https://github.com/LawishBhatia2501/task-manager/blob/main/backend/src/services/TaskService.js">Access rules</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LawishBhatia2501/cricket-tracker">CricTrack</a></h3>
-<a href="https://cricket-tracker-alpha.vercel.app/"><img src="https://raw.githubusercontent.com/LawishBhatia2501/cricket-tracker/main/docs/match-centre.png" alt="CricTrack match centre and ICC Test batting rankings" width="100%"></a>
-<p>Follow live scorecards and player rankings. Score your own matches ball by ball and track the chase.</p>
-<p><strong>JavaScript</strong> · React · Express · PostgreSQL</p>
-<p><strong><a href="https://cricket-tracker-alpha.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/cricket-tracker">Repository</a> · <a href="https://github.com/LawishBhatia2501/cricket-tracker/blob/main/backend/src/utils/cricketLogic.js">Scoring logic</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LawishBhatia2501/AlignMe-ai">AlignMe AI</a></h3>
-<a href="https://alignme-ai.vercel.app/"><img src="https://raw.githubusercontent.com/LawishBhatia2501/AlignMe-ai/main/docs/overview.png" alt="AlignMe start screen with the camera monitoring option" width="100%"></a>
-<p>Use a webcam to estimate sitting posture in the browser. View live angles and export recent readings.</p>
-<p><strong>TypeScript</strong> · React · MediaPipe · Recharts</p>
-<p><strong><a href="https://alignme-ai.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/AlignMe-ai">Repository</a> · <a href="https://github.com/LawishBhatia2501/AlignMe-ai/blob/main/src/utils/postureClassifier.ts">Posture rules</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LawishBhatia2501/GateScope-ECE">GateScope ECE</a></h3>
-<a href="https://gatescope-ece.vercel.app/"><img src="https://raw.githubusercontent.com/LawishBhatia2501/GateScope-ECE/main/docs/desk.png" alt="GateScope study desk with an interactive sampling theorem lesson and subject practice" width="100%"></a>
-<p>Practice GATE ECE questions by topic, take timed tests from 15 years of past papers and try 10 original mocks.</p>
-<p><strong>Python</strong> · FastAPI · React · PostgreSQL</p>
-<p><strong><a href="https://gatescope-ece.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/GateScope-ECE">Repository</a> · <a href="https://github.com/LawishBhatia2501/GateScope-ECE/blob/main/backend/engine.py#L38-L82">Grading logic</a></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/LawishBhatia2501/ResearchOS">ResearchOS</a></h3>
-<a href="https://github.com/LawishBhatia2501/ResearchOS"><img src="https://raw.githubusercontent.com/LawishBhatia2501/ResearchOS/main/docs/workspace.png" alt="ResearchOS workspace with a research question, source selection and example reports" width="100%"></a>
-<p>Ask questions about your files or public sources. Review the agent’s search plan and open the passage behind each cited finding.</p>
-<p><strong>Python</strong> · Next.js · FastAPI · LangGraph · Qwen</p>
-<p><strong><a href="https://researchos-lawish.vercel.app/">Live demo</a></strong> · <a href="https://github.com/LawishBhatia2501/ResearchOS">Repository</a> · <a href="https://github.com/LawishBhatia2501/ResearchOS/blob/main/docs/verification.md">AI evaluation</a></p>
-</td>
-</tr>
-</table>
+- **[ResearchOS](https://researchos-lawish.vercel.app/)** — An AI research assistant that searches documents and public sources, then links each finding to the passage that supports it.
+
+- **[GateScope ECE](https://gatescope-ece.vercel.app/)** — A GATE ECE study platform with topic-wise practice, 15 years of past papers and 10 original timed mock exams.
+
+- **[LinkPulse](https://linkpulse-nine-omega.vercel.app/)** — A URL shortener that tracks clicks and lets you change where a QR code points after it’s printed.
+
+- **[AlignMe AI](https://alignme-ai.vercel.app/)** — A webcam posture monitor that runs in your browser and gives feedback based on the parts of your body it can see.
+
+- **[CricTrack](https://cricket-tracker-alpha.vercel.app/)** — A cricket app for following live scorecards, checking ICC player rankings and scoring your own matches ball by ball.
+
+- **[TaskFlow](https://taskflow-lawish.vercel.app/)** — A team workspace for assigning tasks, tracking deadlines and switching between list and Kanban views.
 
 ## Current Focus
 

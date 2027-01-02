@@ -40,16 +40,22 @@ I build full-stack web applications with a focus on intuitive interfaces and rel
 
 ## Current Focus
 
-- **LLMs and retrieval-augmented generation (RAG)** · Exploring how a study assistant can explain mistakes and cite the relevant passages in a student’s notes.
-- **Agentic AI** · Learning how agents can use tools to plan a study session, generate practice questions and check the answers.
-- **Computer vision** · Exploring how to distinguish a change in posture from a change in camera angle.
+- **Machine learning** · Evaluating models on imbalanced data, explaining predictions and monitoring drift.
+- **LLMs and agentic AI** · Using RAG and tool calls to build assistants that can check their sources.
+- **Computer vision** · Improving real-time detection across different lighting conditions and camera angles.
+- **Distributed systems** · Designing APIs, queues and caches that keep services responsive under load.
 
-## 📊 GitHub Stats
+## 📊 Portfolio Analytics
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
-  <img src="./assets/languages-light.svg" width="486" alt="Most Used Languages by code size across seven projects. JavaScript 45.8%, TypeScript 31.5%, Python 13.8%, CSS 8.7%, HTML 0.1%.">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg">
+    <img src="./assets/languages-light.svg" width="409" alt="Most Used Languages by code size across seven projects. JavaScript 45.9%, TypeScript 31.5%, Python 13.8%, CSS 8.7%, HTML 0.1%.">
+  </picture>&emsp;<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+    <img src="./assets/stats-light.svg" width="409" alt="Public GitHub stats on January 2, 2027. 6 stars, 129 commits, 0 pull requests, 0 issues and contributions to 8 repositories.">
+  </picture>
+</p>
 
 ## Connect with me
 

@@ -1,35 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="486" height="198" viewBox="0 0 486 198" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="409" height="226" viewBox="0 0 409 226" role="img" aria-labelledby="title desc">
   <title id="title">Most Used Languages</title>
-  <desc id="desc">Share of code across seven featured projects by byte count. JavaScript 45.8%, TypeScript 31.5%, Python 13.8%, CSS 8.7%, HTML 0.1%.</desc>
-  <defs>
-    <clipPath id="bar"><rect x="24" y="60" width="438" height="11" rx="5.5"/></clipPath>
-  </defs>
-  <rect x=".5" y=".5" width="485" height="197" rx="9" fill="#0d1117" stroke="#3d444d"/>
-  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', sans-serif">
-    <text x="24" y="39" fill="#58a6ff" font-size="21" font-weight="600">Most Used Languages</text>
+  <desc id="desc">Most Used Languages by code size across seven projects. JavaScript 45.9%, TypeScript 31.5%, Python 13.8%, CSS 8.7%, HTML 0.1%.</desc>
+  <rect x=".5" y=".5" width="408" height="225" rx="9" fill="#0d1117" stroke="#3d444d"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Liberation Sans', sans-serif" fill="#f0f6fc" font-size="15">
+    <text x="22" y="36" fill="#58a6ff" font-size="20" font-weight="600">Most Used Languages</text>
+    <defs>
+      <clipPath id="bar"><rect x="22" y="60" width="365" height="11" rx="5.5"/></clipPath>
+    </defs>
     <g clip-path="url(#bar)">
-      <rect x="24.00000" y="60" width="200.90804" height="11" fill="#f1e05a"/>
-      <rect x="224.90804" y="60" width="138.00823" height="11" fill="#3178c6"/>
-      <rect x="362.91627" y="60" width="60.42732" height="11" fill="#3572A5"/>
-      <rect x="423.34359" y="60" width="38.09480" height="11" fill="#663399"/>
-      <rect x="461.43839" y="60" width="0.56161" height="11" fill="#e34c26"/>
+      <rect x="22.0000" y="60" width="167.4996" height="11" fill="#ff616b"/>
+      <rect x="189.4996" y="60" width="114.9555" height="11" fill="#35cc76"/>
+      <rect x="304.4551" y="60" width="50.3165" height="11" fill="#4799ff"/>
+      <rect x="354.7716" y="60" width="31.7601" height="11" fill="#ffdc45"/>
+      <rect x="386.5318" y="60" width="0.4682" height="11" fill="#ff922e"/>
     </g>
-    <g font-size="15" fill="#f0f6fc">
-      <circle cx="30" cy="98" r="6" fill="#f1e05a" stroke="#f0f6fc" stroke-opacity=".18"/>
-      <text x="45" y="103">JavaScript</text>
-      <text x="227" y="103" text-anchor="end" fill="#c9d1d9" style="font-variant-numeric:tabular-nums">45.8%</text>
-      <circle cx="30" cy="132" r="6" fill="#3178c6" stroke="#f0f6fc" stroke-opacity=".18"/>
-      <text x="45" y="137">TypeScript</text>
-      <text x="227" y="137" text-anchor="end" fill="#c9d1d9" style="font-variant-numeric:tabular-nums">31.5%</text>
-      <circle cx="30" cy="166" r="6" fill="#3572A5" stroke="#f0f6fc" stroke-opacity=".18"/>
-      <text x="45" y="171">Python</text>
-      <text x="227" y="171" text-anchor="end" fill="#c9d1d9" style="font-variant-numeric:tabular-nums">13.8%</text>
-      <circle cx="265" cy="98" r="6" fill="#663399" stroke="#f0f6fc" stroke-opacity=".18"/>
-      <text x="280" y="103">CSS</text>
-      <text x="462" y="103" text-anchor="end" fill="#c9d1d9" style="font-variant-numeric:tabular-nums">8.7%</text>
-      <circle cx="265" cy="132" r="6" fill="#e34c26" stroke="#f0f6fc" stroke-opacity=".18"/>
-      <text x="280" y="137">HTML</text>
-      <text x="462" y="137" text-anchor="end" fill="#c9d1d9" style="font-variant-numeric:tabular-nums">0.1%</text>
-    </g>
+    <circle cx="28" cy="104" r="6" fill="#ff616b" stroke="#f0f6fc" stroke-opacity=".15"/>
+    <text x="43" y="109">JavaScript</text>
+    <text x="185" y="109" fill="#c9d1d9" text-anchor="end" font-variant-numeric="tabular-nums">45.9%</text>
+    <circle cx="28" cy="144" r="6" fill="#35cc76" stroke="#f0f6fc" stroke-opacity=".15"/>
+    <text x="43" y="149">TypeScript</text>
+    <text x="185" y="149" fill="#c9d1d9" text-anchor="end" font-variant-numeric="tabular-nums">31.5%</text>
+    <circle cx="28" cy="184" r="6" fill="#4799ff" stroke="#f0f6fc" stroke-opacity=".15"/>
+    <text x="43" y="189">Python</text>
+    <text x="185" y="189" fill="#c9d1d9" text-anchor="end" font-variant-numeric="tabular-nums">13.8%</text>
+    <circle cx="230" cy="104" r="6" fill="#ffdc45" stroke="#f0f6fc" stroke-opacity=".15"/>
+    <text x="245" y="109">CSS</text>
+    <text x="387" y="109" fill="#c9d1d9" text-anchor="end" font-variant-numeric="tabular-nums">8.7%</text>
+    <circle cx="230" cy="144" r="6" fill="#ff922e" stroke="#f0f6fc" stroke-opacity=".15"/>
+    <text x="245" y="149">HTML</text>
+    <text x="387" y="149" fill="#c9d1d9" text-anchor="end" font-variant-numeric="tabular-nums">0.1%</text>
   </g>
 </svg>
